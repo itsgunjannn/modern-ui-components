@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box1{
+            position: absolute;
+            background-color: purple;
+            height: 150px;
+            width: 150px;
+            border: 5px dashed red;
+        }
+        
+        .box2{
+            position: absolute;
+            background-color: white;
+            height: 150px;
+            width: 150px;
+            left: 190px;
+            top: 30px;
+            z-index: 0;
+        }
+
+        .box3{
+            position: absolute;
+            background-color:burlywood;
+            height: 150px;
+            width: 150px;
+            left: 330px;
+        }
+
+        .box4{
+            position: absolute;
+            background-color: yellow;
+            height: 150px;
+            width: 150px;
+            top: 180px;
+        }
+
+        .box5{
+            position: absolute;
+            background-color: brown;
+            height: 150px;
+            width: 150px;;
+            top: 180px;
+            left: 150px;
+            z-index: 3;
+        }
+
+        .box6{
+            position: absolute;
+            background-color: blue;
+            height: 150px;
+            width: 150px;
+            top: 175px;
+            left: 300px;
+            border: 4px dashed white;
+            z-index: 1;
+        }
+
+        .box7{
+            position: absolute;
+            background-color: gray;
+            height: 150px;
+            width: 150px;
+            top: 350px;
+            border-top-right-radius: 20px;
+            border-bottom-left-radius: 20px;
+        }
+
+        .box8 {
+            position: absolute;
+            background-color: lightblue;
+            height: 150px;
+            width: 150px;
+            top: 40px;
+            left: 195px;
+            z-index: 2;
+            animation-name:myAnimation ;
+            animation-duration: 4s;
+            animation-direction: reverse;     
+        }
+
+        @keyframes myAnimation {
+            0% {background-color: steelblue; left: 195px; top: 40px;}
+            100% {background-color: lightseagreen; left: 0px; top: 40px;}
+        }
+    </style>
+</head>
+<body style="background-color: lightyellow; margin: 0;">
+    
+    <div class="box1">Div 1</div>
+    <div class="box2">Div 2</div>
+    <div class="box3">Div 3</div>
+    <div class="box4">Div 4</div>
+    <div class="box5">Div 5</div>
+    <div class="box6">Div 6</div>
+    <div class="box7">Div 7</div>
+    <div class="box8">Div 8</div>
+
+</body>
+</html>
